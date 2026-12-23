@@ -3,6 +3,17 @@
     <channel>
         <title>Máltíð</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Wed, 23 Dec 2026 12:58:15 +0100</pubDate>
+            <sparkle:version>53</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.1/Maltid-1.0.1.zip" length="6981050" type="application/octet-stream" sparkle:edSignature="1vz6x+2P5hjKVxZMpAc1zV+xTVXVBWrQaD0QuQLuAJYVfAcmOZFRF7Qndby8eMEtacZFcWZXhjvqM4z7BaxPAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.1/Maltid53-47.delta" sparkle:deltaFrom="47" length="786914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nV6FrOOrj2e5lUd3bxfVkguMjZLQRglxAIB1wO+7WToIXTtFSHcAdVnkl9oalkH1zPEw2a/gvJGmKuNTNRplAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Tue, 22 Dec 2026 16:55:50 +0100</pubDate>
             <sparkle:version>47</sparkle:version>
