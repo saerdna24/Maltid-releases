@@ -3,6 +3,19 @@
     <channel>
         <title>Máltíð</title>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Fri, 25 Dec 2026 18:45:37 +0100</pubDate>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.3/Maltid-1.0.3.zip" length="7027116" type="application/octet-stream" sparkle:edSignature="oBoBYyno91riBRP6CLPbti9OmEAFt+c4RJ3V8ct05QRfTZDuWdxrhqtOglAxpPIO7kYR4GZy1MSWn4P3hkMkAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.3/Maltid61-57.delta" sparkle:deltaFrom="57" length="630254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rAQhdLsz4sqpBV2AjwtJaUnyU29qtGZJZ7J/C7NktLpdKMoVQZHgB+MEzGVbYdpTn8Dy8HpWaEK5OP84SRw0AQ=="/>
+                <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.3/Maltid61-53.delta" sparkle:deltaFrom="53" length="628502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DKw8J/byYIM/bYgchdDZFbtqscgk5JmdbpnQI+lJFgvnSDrWFjVtV1rPLBprPWlfw8TNz8Ak5wXNn6YwVocNCw=="/>
+                <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.3/Maltid61-47.delta" sparkle:deltaFrom="47" length="886470" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W1hpWoBkQq4AuvvS63UTAF0FlnqfpmKkrO9YlBbf9l/xpZClw/knegb5QCIOraDNl49ekEENuX7nHBKcaRelDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Fri, 25 Dec 2026 16:58:53 +0100</pubDate>
             <sparkle:version>57</sparkle:version>
@@ -24,14 +37,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.1/Maltid53-47.delta" sparkle:deltaFrom="47" length="786914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nV6FrOOrj2e5lUd3bxfVkguMjZLQRglxAIB1wO+7WToIXTtFSHcAdVnkl9oalkH1zPEw2a/gvJGmKuNTNRplAQ=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Tue, 22 Dec 2026 16:55:50 +0100</pubDate>
-            <sparkle:version>47</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/saerdna24/Maltid-releases/releases/download/v1.0.0/Maltid-1.0.0.zip" length="6948099" type="application/octet-stream" sparkle:edSignature="1Tqs3/PaOLCsm1qjkBOq6cOKqC6snaRd8G6O2ZrrPYrREQCaTHHyDPJY3BeOC3oARE4C8OSW8wnB5WdFc/KDBw=="/>
         </item>
     </channel>
 </rss>
